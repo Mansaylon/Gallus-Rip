@@ -1,0 +1,94 @@
+﻿Gallus-Rip – Nutzungsbedingungen
+================================
+
+Herausgeber: EUL.CH GmbH (Europlink), Ehrenhaustrasse 3, CH-8105 Watt
+Website: https://eul.ch – Kontakt: support@eul.ch
+Stand: 4. Dezember 2026
+
+Bitte lesen Sie diese Bedingungen. Mit der Installation oder Nutzung von
+Gallus-Rip erklären Sie sich damit einverstanden.
+
+
+1. Kostenlose Nutzung
+   Gallus-Rip ist Freeware. Sie dürfen das Programm kostenlos und zeitlich
+   unbegrenzt auf beliebig vielen Geräten nutzen, privat und geschäftlich.
+
+2. Weitergabe
+   Sie dürfen Gallus-Rip weitergeben, auch über Download-Portale und
+   Datenträger, sofern
+   - das Installationsprogramm bzw. die portable Version unverändert und
+     vollständig bleibt (inklusive aller Lizenzdateien),
+   - die Weitergabe kostenlos erfolgt und
+   - nicht der Eindruck entsteht, das Programm stamme von jemand anderem.
+   Verkauf, Vermietung oder Bündelung mit kostenpflichtigen Produkten
+   erfordern die schriftliche Zustimmung der EUL.CH GmbH.
+
+3. Einschränkungen
+   Sie dürfen Gallus-Rip.exe nicht verändern, nicht dekompilieren und
+   nicht zurückentwickeln, soweit das Gesetz dies nicht ausdrücklich
+   erlaubt (z. B. Art. 21 URG zur Herstellung der Interoperabilität).
+   Werbe- und Spendenhinweise dürfen nicht entfernt oder verändert werden.
+
+4. Komponenten von Drittanbietern
+   Gallus-Rip enthält Komponenten von Drittanbietern, insbesondere
+   ffmpeg.exe (FFmpeg) und TagLibSharp.dll (TagLib#) unter der GNU Lesser
+   General Public License (LGPL). Für diese Komponenten gelten
+   ausschliesslich ihre eigenen Lizenzen; Ziffer 3 gilt für sie nicht.
+   Sie dürfen sie insbesondere durch eigene, veränderte Versionen ersetzen
+   und Gallus-Rip zu diesem Zweck auch analysieren, soweit dies zur
+   Fehlersuche an solchen Änderungen nötig ist. Übersicht und Lizenztexte:
+   THIRD-PARTY-LICENSES.txt, Ordner «licenses» und «Über → Lizenzen».
+   Den Quellcode der LGPL-Komponenten stellt die EUL.CH GmbH unter
+   https://eul.ch/gallus-rip/quellcode/ bereit oder auf Anfrage zu.
+
+5. Rechtmässige Nutzung
+   Gallus-Rip dient dazu, eigene Audio-CDs und Audiodateien für den
+   erlaubten Gebrauch zu kopieren und umzuwandeln. Sie sind selbst dafür
+   verantwortlich, das Urheberrecht und die übrigen Gesetze einzuhalten.
+   Gallus-Rip umgeht keinen Kopierschutz und darf nicht dafür verwendet
+   werden.
+
+6. Online-Dienste
+   Für Titelangaben, Cover, Prüfsummen und Updates fragt Gallus-Rip
+   Online-Dienste ab (MusicBrainz, GnuDB, Cover Art Archive,
+   CUETools-Datenbank, Server der EUL.CH GmbH). Diese Dienste werden von
+   Dritten betrieben; ihre Verfügbarkeit und die Richtigkeit ihrer Daten
+   sind nicht gewährleistet. Welche Daten übermittelt werden, steht im
+   Datenschutzhinweis unter «Über → Datenschutz».
+
+7. Werbung und Spenden
+   Gallus-Rip zeigt Hinweise auf eigene Angebote der EUL.CH GmbH und einen
+   Spendenlink. Spenden sind freiwillig und begründen keinen Anspruch auf
+   Leistungen, Support oder Weiterentwicklung.
+
+8. Keine Gewährleistung
+   Gallus-Rip wird kostenlos und «wie besehen» zur Verfügung gestellt.
+   Die EUL.CH GmbH übernimmt keine Gewähr dafür, dass das Programm
+   fehlerfrei, ununterbrochen oder mit jedem Laufwerk und jeder CD
+   funktioniert oder dass Kopien fehlerfrei sind. Prüfen Sie wichtige
+   Ergebnisse und bewahren Sie Originale und Sicherungskopien auf.
+
+9. Haftung
+   Soweit gesetzlich zulässig, ist jede Haftung der EUL.CH GmbH für
+   Schäden aus der Nutzung oder Nichtnutzbarkeit von Gallus-Rip
+   ausgeschlossen, insbesondere für Datenverlust, Schäden an Datenträgern
+   oder Geräten und entgangenen Gewinn. Die Haftung für rechtswidrige
+   Absicht und grobe Fahrlässigkeit bleibt vorbehalten.
+
+10. Marken
+    Der Name «Gallus-Rip» und das Logo sind Kennzeichen der EUL.CH GmbH.
+    Sie dürfen sie verwenden, um auf das unveränderte Programm hinzuweisen.
+
+11. Änderungen
+    Neue Versionen von Gallus-Rip können geänderte Nutzungsbedingungen
+    enthalten. Es gelten jeweils die Bedingungen der installierten Version.
+
+12. Anwendbares Recht und Gerichtsstand
+    Es gilt Schweizer Recht unter Ausschluss des Wiener Kaufrechts.
+    Gerichtsstand ist der Sitz der EUL.CH GmbH; zwingende Gerichtsstände,
+    insbesondere für Konsumentinnen und Konsumenten, bleiben vorbehalten.
+
+13. Teilunwirksamkeit
+    Ist eine Bestimmung unwirksam, bleiben die übrigen gültig. Die
+    unwirksame Bestimmung wird durch eine zulässige ersetzt, die ihrem
+    Zweck am nächsten kommt.
